@@ -109,7 +109,7 @@ AKCAPIT,EQ,AK Capital Services Limited
 AKG,EQ,Akg Exim Limited
 AKI,BE,AKI India Limited
 AKSHAR,EQ,Akshar Spintex Limited
-AKSHARCHEM,BE,AksharChem India Limited
+AKSHARCHEM,EQ,AksharChem India Limited
 AKSHOPTFBR,BE,Aksh Optifibre Limited
 AKUMS,EQ,Akums Drugs and Pharmaceuticals Limited
 ALANKIT,EQ,Alankit Limited
@@ -343,6 +343,7 @@ BESTAGRO,EQ,Best Agrolife Limited
 BETA,EQ,Beta Drugs Limited
 BFINVEST,EQ,BF Investment Limited
 BFUTILITIE,EQ,BF Utilities Limited
+BGLOBAL,BZ,Bharatiya Global Infomedia Limited
 BGRENERGY,BE,BGR Energy Systems Limited
 BHAGCHEM,EQ,Bhagiradha Chemicals & Industries Limited
 BHAGERIA,EQ,Bhageria Industries Limited
@@ -464,6 +465,7 @@ CENTRUM,EQ,Centrum Capital Limited
 CENTUM,EQ,Centum Electronics Limited
 CENTURYPLY,EQ,Century Plyboards (India) Limited
 CERA,EQ,Cera Sanitaryware Limited
+CEREBRAINT,BZ,Cerebra Integrated Technologies Limited
 CESC,EQ,CESC Limited
 CEWATER,EQ,Concord Enviro Systems Limited
 CFEL,BE,Confidence Futuristic Energetech Limited
@@ -488,10 +490,12 @@ CIFL,EQ,Capital India Finance Limited
 CINELINE,EQ,Cineline India Limited
 CINEVISTA,EQ,Cinevista Limited
 CIPLA,EQ,Cipla Limited
+CLCIND,BE,CLC Industries Limited
 CLEAN,EQ,Clean Science and Technology Limited
 CLEANMAX,EQ,Clean Max Enviro Energy Solutions Limited
 CLEDUCATE,EQ,CL Educate Limited
 CLSEL,EQ,Chaman Lal Setia Exports Limited
+CMICABLES,BZ,CMI Limited
 CMLL,EQ,Caliber Mining and Logistics Limited
 CMPDI,EQ,Central Mine Planning & Design Institute Limited
 CMRGREEN,EQ,CMR Green Technologies Limited
@@ -541,7 +545,7 @@ CRYSTALCP,EQ,Crystal Crop Protection Limited
 CSBBANK,EQ,CSB Bank Limited
 CSLFINANCE,EQ,CSL Finance Limited
 CSM,EQ,CSM Technologies Limited
-CTE,BE,Cambridge Technology Enterprises Limited
+CTE,EQ,Cambridge Technology Enterprises Limited
 CUB,EQ,City Union Bank Limited
 CUBEXTUB,BE,Cubex Tubings Limited
 CUMMINSIND,EQ,Cummins India Limited
@@ -663,6 +667,7 @@ ECORECO,EQ,Eco Recycling Limited
 ECOSMOBLTY,EQ,Ecos (India) Mobility & Hospitality Limited
 EDELALTS,EQ,EAAA India Alternatives Limited
 EDELWEISS,EQ,Edelweiss Financial Services Limited
+EDUCOMP,BZ,Educomp Solutions Limited
 EFCIL,EQ,EFC (I) Limited
 EICHERMOT,EQ,Eicher Motors Limited
 EIDPARRY,EQ,EID Parry India Limited
@@ -1044,6 +1049,7 @@ IL&FSTRANS,BZ,IL&FS Transportation Networks Limited
 IMAGICAA,EQ,Imagicaaworld Entertainment Limited
 IMFA,EQ,Indian Metals & Ferro Alloys Limited
 IMPAL,EQ,India Motor Parts and Accessories Limited
+IMPEXFERRO,BZ,Impex Ferro Tech Limited
 INA,EQ,Insolation Energy Limited
 INCREDIBLE,EQ,INCREDIBLE INDUSTRIES LIMITED
 INDBANK,EQ,Indbank Merchant Banking Services Limited
@@ -1271,7 +1277,7 @@ KOKUYOCMLN,EQ,Kokuyo Camlin Limited
 KOLTEPATIL,EQ,Kolte - Patil Developers Limited
 KOPRAN,EQ,Kopran Limited
 KOTAKBANK,EQ,Kotak Mahindra Bank Limited
-KOTARISUG,BE,Kothari Sugars And Chemicals Limited
+KOTARISUG,EQ,Kothari Sugars And Chemicals Limited
 KOTHARIPET,EQ,Kothari Petrochemicals Limited
 KOTHARIPRO,EQ,Kothari Products Limited
 KOTIC,EQ,Kothari Industrial Corporation Limited
@@ -1293,7 +1299,7 @@ KRITI,EQ,Kriti Industries (India) Limited
 KRITIKA,EQ,Kritika Wires Limited
 KRITINUT,EQ,Kriti Nutrients Limited
 KRN,EQ,KRN Heat Exchanger and Refrigeration Limited
-KRONOX,BE,Kronox Lab Sciences Limited
+KRONOX,EQ,Kronox Lab Sciences Limited
 KROSS,EQ,Kross Limited
 KRSNAA,EQ,Krsnaa Diagnostics Limited
 KRYSTAL,EQ,Krystal Integrated Services Limited
@@ -1322,6 +1328,7 @@ LANCORHOL,BE,Lancor Holdings Limited
 LANDMARK,EQ,Landmark Cars Limited
 LANDSMILL,BE,Landsmill Green Limited
 LAOPALA,EQ,La Opala RG Limited
+LASA,BE,Lasa Supergenerics Limited
 LASERPOWER,EQ,Laser Power & Infra Limited
 LATENTVIEW,EQ,Latent View Analytics Limited
 LATTEYS,EQ,Latteys Industries Limited
@@ -1482,7 +1489,7 @@ MIDHANI,EQ,Mishra Dhatu Nigam Limited
 MIDWESTLTD,BE,Midwest Limited
 MIIL,EQ,Meghna Infracon Infrastructure Limited
 MILKYMIST,EQ,Milky Mist Dairy Food Limited
-MINALIND,BE,Minal Industries Limited
+MINALIND,EQ,Minal Industries Limited
 MINDACORP,EQ,Minda Corporation Limited
 MINDTECK,EQ,Mindteck (India) Limited
 MIRZAINT,EQ,Mirza International Limited
@@ -1524,7 +1531,7 @@ MOTHERSON,EQ,Samvardhana Motherson International Limited
 MOTILALOFS,EQ,Motilal Oswal Financial Services Limited
 MOTISONS,EQ,Motisons Jewellers Limited
 MOTOGENFIN,EQ,The Motor & General Finance Limited
-MPDL,BE,MPDL Limited
+MPDL,EQ,MPDL Limited
 MPHASIS,EQ,MphasiS Limited
 MPIMANIPAL,EQ,Manipal Payment and Identity Solutions Limited
 MPSLTD,EQ,MPS Limited
@@ -1553,8 +1560,9 @@ MUTHOOTMF,EQ,Muthoot Microfin Limited
 MVELECTRO,EQ,MV Electrosystems Limited
 MVGJL,EQ,Manoj Vaibhav Gems N Jewellers Limited
 MWL,EQ,Mangalam Worldwide Limited
-MYSORPETRO,BE,Mysore Petro Chemicals Limited
+MYSORPETRO,EQ,Mysore Petro Chemicals Limited
 NACLIND,EQ,NACL Industries Limited
+NAGAFERT,BZ,Nagarjuna Fertilizers and Chemicals Limited
 NAGREEKCAP,EQ,Nagreeka Capital & Infrastructure Limited
 NAGREEKEXP,EQ,Nagreeka Exports Limited
 NAHARCAP,EQ,Nahar Capital and Financial Services Limited
@@ -1567,7 +1575,7 @@ NATCAPSUQ,BE,Natural Capsules Limited
 NATCOPHARM,EQ,Natco Pharma Limited
 NATHBIOGEN,EQ,Nath Bio-Genes (India) Limited
 NATIONALUM,EQ,National Aluminium Company Limited
-NATIONSTD,EQ,National Standard (India) Limited
+NATIONSTD,BE,National Standard (India) Limited
 NAUKRI,EQ,Info Edge (India) Limited
 NAVA,EQ,NAVA LIMITED
 NAVINFLUOR,EQ,Navin Fluorine International Limited
@@ -1871,6 +1879,7 @@ RAJRATAN,EQ,Rajratan Global Wire Limited
 RAJRILTD,BE,Raj Rayon Industries Limited
 RAJSREESUG,EQ,Rajshree Sugars & Chemicals Limited
 RAJTV,EQ,Raj Television Network Limited
+RAJVIR,BZ,Rajvir Industries Limited
 RALLIS,EQ,Rallis India Limited
 RAMANEWS,EQ,Shree Rama Newsprint Limited
 RAMAPHO,EQ,Rama Phosphates Limited
@@ -2051,6 +2060,7 @@ SEDEMAC,EQ,SEDEMAC Mechatronics Limited
 SEIL,EQ,Shanti Educational Initiatives Limited
 SEJALLTD,EQ,Sejal Glass Limited
 SEKURITIND,EQ,Saint Gobain Sekurit India Limited
+SELMC,BE,SEL Manufacturing Company Limited
 SEMAC,EQ,Semac Construction Limited
 SENCO,EQ,Senco Gold Limited
 SENORES,EQ,Senores Pharmaceuticals Limited
@@ -2128,9 +2138,9 @@ SICALLOG,EQ,Sical Logistics Limited
 SIEL,EQ,Superior Industrial Enterprises Limited
 SIEMENS,EQ,Siemens Limited
 SIGACHI,EQ,Sigachi Industries Limited
-SIGIND,BE,Signet Industries Limited
+SIGIND,EQ,Signet Industries Limited
 SIGMA,EQ,Sigma Solve Limited
-SIGMAADV,BE,SIGMA ADVANCED SYSTEMS LIMITED
+SIGMAADV,EQ,SIGMA ADVANCED SYSTEMS LIMITED
 SIGNATURE,EQ,Signatureglobal (India) Limited
 SIGNPOST,EQ,Signpost India Limited
 SIKA,EQ,Sika Interplant Systems Limited
@@ -2154,6 +2164,7 @@ SJS,EQ,S.J.S. Enterprises Limited
 SJVN,EQ,SJVN Limited
 SKFINDIA,EQ,SKF India Limited
 SKFINDUS,EQ,SKF India (Industrial) Limited
+SKIL,BZ,SKIL Infrastructure Limited
 SKIPPER,EQ,Skipper Limited
 SKMEGGPROD,EQ,SKM Egg Products Export (India) Limited
 SKYGOLD,EQ,SKY GOLD AND DIAMONDS LIMITED
@@ -2162,6 +2173,7 @@ SMARTLINK,EQ,Smartlink Holdings Limited
 SMARTWORKS,EQ,Smartworks Coworking Spaces Limited
 SMCGLOBAL,EQ,SMC Global Securities Limited
 SMLMAH,EQ,SML Mahindra Limited
+SMLMAH-RE,BE,SML Mahindra Limited-RE
 SMLT,BE,Sarthak Metals Limited
 SMSPHARMA,EQ,SMS Pharmaceuticals Limited
 SMT,EQ,Sahajanand Medical Technologies Limited
@@ -2189,6 +2201,7 @@ SPARC,EQ,Sun Pharma Advanced Research Company Limited
 SPCENET,EQ,Spacenet Enterprises India Limited
 SPECIALITY,EQ,Speciality Restaurants Limited
 SPECTRUM,EQ,Spectrum Electrical Industries Limited
+SPECTSTM,EQ,Spectrum Talent Management Limited
 SPELS,EQ,SPEL Semiconductor Limited
 SPENCERS,EQ,Spencer's Retail Limited
 SPIC,EQ,Southern Petrochemicals Industries Corporation  Limited
@@ -2266,7 +2279,7 @@ SUPREMEENG,BZ,Supreme Engineering Limited
 SUPREMEIND,EQ,Supreme Industries Limited
 SUPREMEINF,EQ,Supreme Infrastructure India Limited
 SUPRIYA,EQ,Supriya Lifescience Limited
-SUPTANERY,BE,Super Tannery Limited
+SUPTANERY,EQ,Super Tannery Limited
 SURAJEST,EQ,Suraj Estate Developers Limited
 SURAJLTD,EQ,Suraj Limited
 SURAKSHA,EQ,Suraksha Diagnostic Limited
@@ -2286,7 +2299,7 @@ SVLL,EQ,Shree Vasu Logistics Limited
 SVPGLOB,EQ,SVP GLOBAL TEXTILES LIMITED
 SWANCORP,EQ,SWAN CORP LIMITED
 SWANDEF,BE,Swan Defence and Heavy Industries Limited
-SWARAJ,BE,Swaraj Suiting Limited
+SWARAJ,EQ,Swaraj Suiting Limited
 SWARAJENG,EQ,Swaraj Engines Limited
 SWARNSAR,BE,Swarnsarita Jewels India Limited
 SWASTIKAIN,EQ,Swastika Infra Limited
@@ -2347,7 +2360,7 @@ TEMBO,EQ,Tembo Global Industries Limited
 TEMPSENS,EQ,Tempsens Instruments (India) Limited
 TENNIND,EQ,Tenneco Clean Air India Limited
 TERAI,EQ,Terai Tea Company Limited
-TERASOFT,EQ,Tera Software Limited
+TERASOFT,BE,Tera Software Limited
 TEXINFRA,EQ,Texmaco Infrastructure & Holdings Limited
 TEXMOPIPES,EQ,Texmo Pipes and Products Limited
 TEXRAIL,EQ,Texmaco Rail & Engineering Limited
@@ -2461,6 +2474,7 @@ UNITDSPR,EQ,United Spirits Limited
 UNITECH,EQ,Unitech Limited
 UNITEDPOLY,EQ,United Polyfab Gujarat Limited
 UNITEDTEA,EQ,The United Nilgiri Tea Estates Company Limited
+UNIVAFOODS,BE,Univa Foods Limited
 UNIVASTU,BE,Univastu India Limited
 UNIVCABLES,EQ,Universal Cables Limited
 UNIVPHOTO,BE,Universus Photo Imagings Limited
@@ -2501,7 +2515,7 @@ VEDPOWER,EQ,Vedanta Power Limited
 VEEDOL,EQ,Veedol Corporation Limited
 VEEFIN,EQ,Veefin Solutions Limited
 VEEGALAND,EQ,Veegaland Developers Limited
-VELJAN,BE,Veljan Denison Limited
+VELJAN,EQ,Veljan Denison Limited
 VENKEYS,EQ,Venky's (India) Limited
 VENTIVE,EQ,Ventive Hospitality Limited
 VENUSPIPES,EQ,Venus Pipes & Tubes Limited
