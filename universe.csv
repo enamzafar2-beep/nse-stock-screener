@@ -399,7 +399,6 @@ BOMDYEING,EQ,Bombay Dyeing & Mfg Company Limited
 BONDADA,EQ,Bondada Engineering Limited
 BONFIG,EQ,Bonfiglioli Transmissions Limited
 BONLON,EQ,Bonlon Industries Limited
-BONLON-RE,BE,Bonlon Industries Limited-RE
 BORANA,EQ,Borana Weaves Limited
 BOROLTD,EQ,Borosil Limited
 BORORENEW,EQ,BOROSIL RENEWABLES LIMITED
@@ -956,7 +955,7 @@ HEADSUP,EQ,Heads UP Ventures Limited
 HEALTHX,EQ,Health X Platform Limited
 HECPROJECT,EQ,HEC Infra Projects Limited
 HEGAM,EQ,HEG Advanced Materials Limited
-HEGRAPHITE,BE,HEG Limited
+HEGRAPHITE,EQ,HEG Limited
 HEIDELBERG,EQ,HeidelbergCement India Limited
 HEMIPROP,EQ,Hemisphere Properties India Limited
 HERANBA,EQ,Heranba Industries Limited
@@ -984,7 +983,6 @@ HINDCOPPER,EQ,Hindustan Copper Limited
 HINDOILEXP,EQ,Hindustan Oil Exploration Company Limited
 HINDPETRO,EQ,Hindustan Petroleum Corporation Limited
 HINDUNILVR,EQ,Hindustan Unilever Limited
-HINDWAREAP,EQ,Hindware Home Innovation Limited
 HINDZINC,EQ,Hindustan Zinc Limited
 HIRECT,EQ,Hirect Limited
 HISARMETAL,EQ,Hisar Metal Industries Limited
@@ -1098,6 +1096,7 @@ INOXINDIA,EQ,INOX India Limited
 INOXWIND,EQ,Inox Wind Limited
 INSECTICID,EQ,Insecticides (India) Limited
 INSPIRISYS,EQ,Inspirisys Solutions Limited
+INTEGRIS,EQ,Integris Medtech Limited
 INTELLECT,EQ,Intellect Design Arena Limited
 INTENTECH,EQ,Intense Technologies Limited
 INTERARCH,EQ,Interarch Building Solutions Limited
@@ -1499,7 +1498,7 @@ MITTAL,EQ,Mittal Life Style Limited
 MKEXIM,EQ,M.K. Exim (India) Limited
 MKJEWELS,EQ,M. K. Sons Fine Jewels Limited
 MKPL,EQ,M K Proteins Limited
-MLKFOOD,EQ,Milkfood Limited
+MLKFOOD,BE,Milkfood Limited
 MMFL,EQ,MM Forgings Limited
 MMP,EQ,MMP Industries Limited
 MMTC,EQ,MMTC Limited
@@ -1623,7 +1622,7 @@ NILASPACES,EQ,Nila Spaces Limited
 NILE,EQ,Nile Limited
 NILKAMAL,EQ,Nilkamal Limited
 NIMBSPROJ,EQ,Nimbus Projects Limited
-NINSYS,EQ,NINtec Systems Limited
+NINSYS,BE,NINtec Systems Limited
 NIPPOBATRY,EQ,Indo-National Limited
 NIRAJ,EQ,Niraj Cement Structurals Limited
 NIRAJISPAT,EQ,Niraj Ispat Industries Limited
@@ -1894,7 +1893,7 @@ RANEHOLDIN,EQ,Rane Holdings Limited
 RATEGAIN,EQ,Rategain Travel Technologies Limited
 RATNAMANI,EQ,Ratnamani Metals & Tubes Limited
 RATNAVEER,EQ,Ratnaveer Precision Engineering Limited
-RAYMOND,EQ,Raymond Limited
+RAYMOND,BE,Raymond Limited
 RAYMONDLSL,EQ,Raymond Lifestyle Limited
 RAYMONDREL,EQ,Raymond Realty Limited
 RBA,EQ,Restaurant Brands Asia Limited
@@ -2137,7 +2136,7 @@ SIEMENS,EQ,Siemens Limited
 SIGACHI,EQ,Sigachi Industries Limited
 SIGIND,EQ,Signet Industries Limited
 SIGMA,EQ,Sigma Solve Limited
-SIGMAADV,EQ,SIGMA ADVANCED SYSTEMS LIMITED
+SIGMAADV,BE,SIGMA ADVANCED SYSTEMS LIMITED
 SIGNATURE,EQ,Signatureglobal (India) Limited
 SIGNPOST,EQ,Signpost India Limited
 SIKA,EQ,Sika Interplant Systems Limited
@@ -2378,6 +2377,7 @@ THOMASCOTT,BE,Thomas Scott (India) Limited
 THYROCARE,EQ,Thyrocare Technologies Limited
 TI,EQ,Tilaknagar Industries Limited
 TICL,EQ,Twamev Construction and Infrastructure Limited
+TIERAMET,BE,Tieramet Limited
 TIGERLOGS,EQ,Tiger Logistics (India) Limited
 TIIL,EQ,Technocraft Industries (India) Limited
 TIINDIA,EQ,Tube Investments of India Limited
@@ -2395,6 +2395,7 @@ TIRUPATIFL,EQ,Tirupati Forge Limited
 TITAGARH,EQ,TITAGARH RAIL SYSTEMS LIMITED
 TITAN,EQ,Titan Company Limited
 TMB,EQ,Tamilnad Mercantile Bank Limited
+TMCINDIA,EQ,TMC Transformers (India) Limited
 TMCV,EQ,Tata Motors Limited
 TMPV,EQ,Tata Motors Passenger Vehicles Limited
 TNPETRO,EQ,Tamilnadu PetroProducts Limited
@@ -2416,6 +2417,7 @@ TRANSPEK,EQ,Transpek Industry Limited
 TRANSRAILL,EQ,Transrail Lighting Limited
 TRANSWORLD,BE,TRANSWORLD SHIPPING LINES LIMITED
 TRAVELFOOD,EQ,Travel Food Services Limited
+TRAVELPLUS,EQ,Travelstack Tech Limited
 TREEHOUSE,EQ,Tree House Education & Accessories Limited
 TREJHARA,EQ,TREJHARA SOLUTIONS LIMITED
 TREL,EQ,Transindia Real Estate Limited
