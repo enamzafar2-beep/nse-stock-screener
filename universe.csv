@@ -346,7 +346,6 @@ BESTAGRO,EQ,Best Agrolife Limited
 BETA,EQ,Beta Drugs Limited
 BFINVEST,EQ,BF Investment Limited
 BFUTILITIE,EQ,BF Utilities Limited
-BGLOBAL,BZ,Bharatiya Global Infomedia Limited
 BGRENERGY,BE,BGR Energy Systems Limited
 BHAGCHEM,EQ,Bhagiradha Chemicals & Industries Limited
 BHAGERIA,EQ,Bhageria Industries Limited
@@ -468,7 +467,6 @@ CENTRUM,EQ,Centrum Capital Limited
 CENTUM,EQ,Centum Electronics Limited
 CENTURYPLY,EQ,Century Plyboards (India) Limited
 CERA,EQ,Cera Sanitaryware Limited
-CEREBRAINT,BZ,Cerebra Integrated Technologies Limited
 CESC,EQ,CESC Limited
 CEWATER,EQ,Concord Enviro Systems Limited
 CFEL,EQ,Confidence Futuristic Energetech Limited
@@ -498,7 +496,6 @@ CLEAN,EQ,Clean Science and Technology Limited
 CLEANMAX,EQ,Clean Max Enviro Energy Solutions Limited
 CLEDUCATE,EQ,CL Educate Limited
 CLSEL,EQ,Chaman Lal Setia Exports Limited
-CMICABLES,BZ,CMI Limited
 CMLL,EQ,Caliber Mining and Logistics Limited
 CMPDI,EQ,Central Mine Planning & Design Institute Limited
 CMRGREEN,EQ,CMR Green Technologies Limited
@@ -670,7 +667,6 @@ ECORECO,EQ,Eco Recycling Limited
 ECOSMOBLTY,EQ,Ecos (India) Mobility & Hospitality Limited
 EDELALTS,EQ,EAAA India Alternatives Limited
 EDELWEISS,EQ,Edelweiss Financial Services Limited
-EDUCOMP,BZ,Educomp Solutions Limited
 EFCIL,EQ,EFC (I) Limited
 EICHERMOT,EQ,Eicher Motors Limited
 EIDPARRY,EQ,EID Parry India Limited
@@ -995,7 +991,6 @@ HINDZINC,EQ,Hindustan Zinc Limited
 HIRECT,EQ,Hirect Limited
 HISARMETAL,EQ,Hisar Metal Industries Limited
 HITECH,EQ,Hi-Tech Pipes Limited
-HITECHCORP,BE,Hitech Corporation Limited
 HITECHGEAR,BE,The Hi-Tech Gears Limited
 HLEGLAS,EQ,HLE Glascoat Limited
 HLVLTD,EQ,HLV LIMITED
@@ -1339,7 +1334,6 @@ LANCORHOL,EQ,Lancor Holdings Limited
 LANDMARK,EQ,Landmark Cars Limited
 LANDSMILL,BE,Landsmill Green Limited
 LAOPALA,EQ,La Opala RG Limited
-LASA,BE,Lasa Supergenerics Limited
 LASERPOWER,EQ,Laser Power & Infra Limited
 LATENTVIEW,EQ,Latent View Analytics Limited
 LATTEYS,EQ,Latteys Industries Limited
@@ -1453,7 +1447,7 @@ MASFIN,EQ,MAS Financial Services Limited
 MASKINVEST,EQ,Mask Investments Limited
 MASTEK,EQ,Mastek Limited
 MASTERTR,EQ,Master Trust Limited
-MATANGI,BE,Matangi Rubber Limited
+MATANGI,EQ,Matangi Rubber Limited
 MATRIMONY,EQ,Matrimony.Com Limited
 MAWANASUG,BE,Mawana Sugars Limited
 MAXESTATES,EQ,Max Estates Limited
@@ -1763,7 +1757,7 @@ PDSL,EQ,PDS Limited
 PEARLPOLY,EQ,Pearl Polymers Limited
 PENIND,EQ,Pennar Industries Limited
 PENINLAND,EQ,Peninsula Land Limited
-PERMAGN,EQ,Permanent Magnets Limited
+PERMAGN,BE,Permanent Magnets Limited
 PERNIASPOP,EQ,Purple Style Labs Limited
 PERSISTENT,EQ,Persistent Systems Limited
 PETRONET,EQ,Petronet LNG Limited
@@ -1892,7 +1886,6 @@ RAJRATAN,EQ,Rajratan Global Wire Limited
 RAJRILTD,BE,Raj Rayon Industries Limited
 RAJSREESUG,EQ,Rajshree Sugars & Chemicals Limited
 RAJTV,BE,Raj Television Network Limited
-RAJVIR,BZ,Rajvir Industries Limited
 RALLIS,EQ,Rallis India Limited
 RAMANEWS,EQ,Shree Rama Newsprint Limited
 RAMAPHO,EQ,Rama Phosphates Limited
@@ -2072,7 +2065,6 @@ SEDEMAC,EQ,SEDEMAC Mechatronics Limited
 SEIL,EQ,Shanti Educational Initiatives Limited
 SEJALLTD,EQ,Sejal Glass Limited
 SEKURITIND,EQ,Saint Gobain Sekurit India Limited
-SELMC,BE,SEL Manufacturing Company Limited
 SEMAC,EQ,Semac Construction Limited
 SENCO,EQ,Senco Gold Limited
 SENORES,EQ,Senores Pharmaceuticals Limited
@@ -2177,7 +2169,6 @@ SJVN,EQ,SJVN Limited
 SKCIL,EQ,Shri Keshav Cements and Infra Limited
 SKFINDIA,EQ,SKF India Limited
 SKFINDUS,EQ,SKF India (Industrial) Limited
-SKIL,BZ,SKIL Infrastructure Limited
 SKIPPER,EQ,Skipper Limited
 SKMEGGPROD,EQ,SKM Egg Products Export (India) Limited
 SKYGOLD,EQ,SKY GOLD AND DIAMONDS LIMITED
@@ -2265,7 +2256,7 @@ SUDEEPPHRM,EQ,Sudeep Pharma Limited
 SUKHJITS,EQ,Sukhjit Starch & Chemicals Limited
 SULA,EQ,Sula Vineyards Limited
 SUMEDHA,EQ,Sumedha Fiscal Services Limited
-SUMEETINDS,EQ,Sumeet Industries Limited
+SUMEETINDS,BE,Sumeet Industries Limited
 SUMICHEM,EQ,Sumitomo Chemical India Limited
 SUMIT,EQ,Sumit Woods Limited
 SUMMITSEC,EQ,Summit Securities Limited
@@ -2490,7 +2481,6 @@ UNITDSPR,EQ,United Spirits Limited
 UNITECH,EQ,Unitech Limited
 UNITEDPOLY,EQ,United Polyfab Gujarat Limited
 UNITEDTEA,EQ,The United Nilgiri Tea Estates Company Limited
-UNIVAFOODS,BE,Univa Foods Limited
 UNIVASTU,EQ,Univastu India Limited
 UNIVCABLES,EQ,Universal Cables Limited
 UNIVPHOTO,BE,Universus Photo Imagings Limited
@@ -2606,7 +2596,6 @@ WABAG,EQ,VA Tech Wabag Limited
 WAKEFIT,EQ,Wakefit Innovations Limited
 WALCHANNAG,EQ,Walchandnagar Industries Limited
 WANBURY,EQ,Wanbury Limited
-WARDINMOBI,BZ,Wardwizard Innovations & Mobility Limited
 WATERBASE,EQ,Waterbase Limited
 WCIL,EQ,Western Carriers (India) Limited
 WEALTH,EQ,Wealth First Portfolio Managers Limited
