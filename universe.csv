@@ -176,6 +176,7 @@ APOLLOPIPE,EQ,Apollo Pipes Limited
 APOLLOTYRE,EQ,Apollo Tyres Limited
 APOLSINHOT,EQ,Apollo Sindoori Hotels Limited
 APOORVA,EQ,Apoorva Leasing Finance and Investment Company Limited
+APPLCONTNR,EQ,APPL Containers Limited
 APTECHT,EQ,Aptech Limited
 APTUS,EQ,Aptus Value Housing Finance India Limited
 AQYLON,BE,Aqylon Nexus Limited
@@ -364,7 +365,7 @@ BI,BE,Bilcare Limited
 BIGBLOC,EQ,Bigbloc Construction Limited
 BIKAJI,EQ,Bikaji Foods International Limited
 BIL,EQ,Bhartiya International Limited
-BILVYAPAR,BE,BIL VYAPAR LIMITED
+BILVYAPAR,EQ,BIL VYAPAR LIMITED
 BIMETAL,EQ,Bimetal Bearings Limited
 BIOCON,EQ,Biocon Limited
 BIOFILCHEM,EQ,Biofil Chemicals & Pharmaceuticals Limited
@@ -445,6 +446,7 @@ CAPLIPOINT,EQ,Caplin Point Laboratories Limited
 CAPTRUST,BE,Capital Trust Limited
 CARBORUNIV,EQ,Carborundum Universal Limited
 CARERATING,EQ,CARE Ratings Limited
+CARLINDIA,EQ,Carlsberg India Limited
 CARRARO,EQ,Carraro India Limited
 CARTRADE,EQ,Cartrade Tech Limited
 CARYSIL,EQ,CARYSIL LIMITED
@@ -661,7 +663,7 @@ EASEMYTRIP,EQ,Easy Trip Planners Limited
 EASTSILK,BE,Eastern Silk Industries Limited
 EASTWEST,EQ,East West Freight Carriers Limited
 EBGNG,EQ,GNG Electronics Limited
-EBIX,EQ,EBIX Limited
+EBIX,BE,EBIX Limited
 ECLERX,EQ,eClerx Services Limited
 ECORECO,EQ,Eco Recycling Limited
 ECOSMOBLTY,EQ,Ecos (India) Mobility & Hospitality Limited
@@ -838,7 +840,7 @@ GLAND,EQ,Gland Pharma Limited
 GLASSWALL,EQ,Glass Wall Systems (India) Limited
 GLAXO,EQ,GlaxoSmithKline Pharmaceuticals Limited
 GLENMARK,EQ,Glenmark Pharmaceuticals Limited
-GLFL,EQ,Gujarat Lease Financing Limited
+GLFL,BE,Gujarat Lease Financing Limited
 GLOBAL,BE,Global Education Limited
 GLOBALE,EQ,Globale Tessile Limited
 GLOBALVECT,EQ,Global Vectra Helicorp Limited
@@ -1003,6 +1005,7 @@ HONASA,EQ,Honasa Consumer Limited
 HONAUT,EQ,Honeywell Automation India Limited
 HONDAPOWER,EQ,Honda India Power Products Limited
 HORIZONIND,EQ,Horizon Industrial Parks Limited
+HOTELPOLO,EQ,Hotel Polo Towers Limited
 HPAL,EQ,HP Adhesives Limited
 HPIL,EQ,Hindprakash Industries Limited
 HPL,EQ,HPL Electric & Power Limited
@@ -1459,7 +1462,7 @@ MAZDOCK,EQ,Mazagon Dock Shipbuilders Limited
 MBAPL,EQ,Madhya Bharat Agro Products Limited
 MBECL,BE,Mcnally Bharat Engineering Company Limited
 MBEL,EQ,M & B Engineering Limited
-MBLINFRA,EQ,MBL Infrastructure Limited
+MBLINFRA,BE,MBL Infrastructure Limited
 MCCHRLS-B,EQ,Mac Charles India Limited
 MCL,EQ,M TEK COPPER LIMITED
 MCLEODRUSS,EQ,Mcleod Russel India Limited
@@ -1499,7 +1502,7 @@ MILKYMIST,EQ,Milky Mist Dairy Food Limited
 MINALIND,EQ,Minal Industries Limited
 MINDACORP,EQ,Minda Corporation Limited
 MINDTECK,EQ,Mindteck (India) Limited
-MIRZAINT,EQ,Mirza International Limited
+MIRZAINT,BE,Mirza International Limited
 MITCON,EQ,MITCON Consultancy & Engineering Services Limited
 MITSU,EQ,Mitsu Chem Plast Limited
 MKEXIM,EQ,M.K. Exim (India) Limited
@@ -2386,7 +2389,7 @@ THOMASCOOK,EQ,Thomas Cook  (India)  Limited
 THOMASCOTT,BE,Thomas Scott (India) Limited
 THYROCARE,EQ,Thyrocare Technologies Limited
 TI,EQ,Tilaknagar Industries Limited
-TICL,EQ,Twamev Construction and Infrastructure Limited
+TICL,BE,Twamev Construction and Infrastructure Limited
 TIERAMET,BE,Tieramet Limited
 TIGERLOGS,EQ,Tiger Logistics (India) Limited
 TIIL,EQ,Technocraft Industries (India) Limited
@@ -2466,6 +2469,7 @@ UFLEX,EQ,UFLEX Limited
 UFO,EQ,UFO Moviez India Limited
 UGARSUGAR,BE,The Ugar Sugar Works Limited
 UGROCAP,EQ,Ugro Capital Limited
+UJINPHARMA,EQ,Ujin Pharma Limited
 UJJIVANSFB,EQ,Ujjivan Small Finance Bank Limited
 ULTRACEMCO,EQ,UltraTech Cement Limited
 ULTRAMAR,EQ,Ultramarine & Pigments Limited
